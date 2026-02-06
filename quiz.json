@@ -1,0 +1,82 @@
+[
+  {
+    "title": "Which HTML tag is used to make a line break?",
+    "answer_1": "<br>",
+    "answer_2": "<hr>",
+    "answer_3": "<p>",
+    "answer_4": "<i>",
+    "r_answer": "<br>"
+  },
+  {
+    "title": "Which tag is used to create the largest heading in HTML?",
+    "answer_1": "<h6>",
+    "answer_2": "<head>",
+    "answer_3": "<h1>",
+    "answer_4": "<title>",
+    "r_answer": "<h1>"
+  },
+  {
+    "title": "Which HTML tag is used to create a horizontal line?",
+    "answer_1": "<line>",
+    "answer_2": "<hr>",
+    "answer_3": "<br>",
+    "answer_4": "<p>",
+    "r_answer": "<hr>"
+  },
+  {
+    "title": "Which tag is used to make text italic in HTML?",
+    "answer_1": "<b>",
+    "answer_2": "<strong>",
+    "answer_3": "<em>",
+    "answer_4": "<i>",
+    "r_answer": "<i>"
+  },
+  {
+    "title": "Which HTML tag is used to insert an image?",
+    "answer_1": "<image>",
+    "answer_2": "<img>",
+    "answer_3": "<src>",
+    "answer_4": "<pic>",
+    "r_answer": "<img>"
+  },
+  {
+    "title": "Which attribute is used to provide an image path?",
+    "answer_1": "href",
+    "answer_2": "link",
+    "answer_3": "src",
+    "answer_4": "path",
+    "r_answer": "src"
+  },
+  {
+    "title": "Which tag is used to create a hyperlink?",
+    "answer_1": "<link>",
+    "answer_2": "<href>",
+    "answer_3": "<a>",
+    "answer_4": "<url>",
+    "r_answer": "<a>"
+  },
+  {
+    "title": "Which HTML tag is used to create a paragraph?",
+    "answer_1": "<paragraph>",
+    "answer_2": "<p>",
+    "answer_3": "<text>",
+    "answer_4": "<div>",
+    "r_answer": "<p>"
+  },
+  {
+    "title": "Which tag is used to create an unordered list?",
+    "answer_1": "<ol>",
+    "answer_2": "<li>",
+    "answer_3": "<ul>",
+    "answer_4": "<list>",
+    "r_answer": "<ul>"
+  },
+  {
+    "title": "Which tag is used to define a list item?",
+    "answer_1": "<ul>",
+    "answer_2": "<ol>",
+    "answer_3": "<li>",
+    "answer_4": "<item>",
+    "r_answer": "<li>"
+  }
+]

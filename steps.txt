@@ -1,0 +1,15 @@
+Create JSON Object For Questions
+Start Creating HTML Markup
+Add Dummy Data
+Create The Styling
+Fetch Number Of Questions From JSON Object
+Show Questions Count + Questions Category
+Show The Number Of Bullets Depend on Questions Count
+Set The Number For The Right and Wrong Answers
+Create Countdown Timer
+Fetch The Questions From The JSON Object
+Show First Question
+Check Answer and Hide Question Then Show Next One
+If The Time End Mark The Question As Wrong and Show Next Question
+Add Class On Bullet After Answering The Question
+If Questions Finished Show The Result
